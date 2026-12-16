@@ -43,9 +43,7 @@ It also wrote good code, though some of that may be from my prompt. I took some 
 
 The AI even did well on the icon. I wrote:
 
-```
-Give me a couple icon options for the app. Favor simple, geometric shapes
-```
+> Give me a couple icon options for the app. Favor simple, geometric shapes
 
 ![Two app logos. The left has a grid with a route on top, and the right has a map with a grid on top](grid-my-run-logos.webp)
 
