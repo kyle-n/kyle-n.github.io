@@ -27,12 +27,14 @@
       <p>
         Helping teams ship great frontends with <a
           href="https://www.bitovi.com"
-          target="_blank">Bitovi</a
+          target="_blank"
         >
+          Bitovi
+        </a>
         by day, making
-        <a href="https://www.nazariosoftware.com" target="_blank"
-          >cool side projects</a
-        > by night.
+        <a href="https://www.nazariosoftware.com" target="_blank">
+          cool side projects
+        </a> by night.
       </p>
     </div>
   </section>
@@ -51,8 +53,8 @@
           href="https://www.nazariosoftware.com"
           target="_blank"
         >
-          web extensions</a
-        >
+          web extensions
+        </a>
       </li>
     </ul>
   </section>

@@ -1,22 +1,21 @@
 <script lang="ts">
   import { base } from '$app/paths';
 
-  export let keywords: string | undefined;
+  let { keywords }: { keywords?: string } = $props();
 
-  let keywordList = new Set<string>();
-  $: {
-    if (keywords) {
-      keywordList = new Set(keywords.split(',').map(keyword => keyword.trim()));
-    }
-  }
+  let keywordList = $derived(
+    keywords
+      ? new Set(keywords.split(',').map(keyword => keyword.trim()))
+      : new Set<string>()
+  );
 </script>
 
 {#if keywords}
   <div class="keyword-links">
     {#each keywordList as keyword (keyword)}
-      <a href={base + '/blog/keyword/' + keyword} class="jumpy-link"
-        >#{keyword}</a
-      >
+      <a href={base + '/blog/keyword/' + keyword} class="jumpy-link">
+        #{keyword}
+      </a>
     {/each}
   </div>
 {/if}

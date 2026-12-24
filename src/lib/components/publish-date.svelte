@@ -2,10 +2,9 @@
   import { getCorrectedPostDate } from '$lib/post-handlers';
   import dayjs from 'dayjs';
 
-  export let date: Date | string;
+  let { date }: { date: Date | string } = $props();
 
-  const dateWithTimezoneOffset = getCorrectedPostDate(date);
-  const content = dayjs(dateWithTimezoneOffset).format();
+  let content = $derived(dayjs(getCorrectedPostDate(date)).format());
 </script>
 
 <svelte:head>

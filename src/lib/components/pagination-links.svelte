@@ -1,13 +1,17 @@
 <script lang="ts">
   import { base } from '$app/paths';
 
-  export let currentPage: number;
-  export let totalPageCount: number;
+  let {
+    currentPage,
+    totalPageCount
+  }: {
+    currentPage: number;
+    totalPageCount: number;
+  } = $props();
 
-  const pageNumbers: number[] = [];
-  for (let i = 0; i < totalPageCount; i++) {
-    pageNumbers.push(i + 1);
-  }
+  let pageNumbers = $derived(
+    Array.from({ length: totalPageCount }, (_, i) => i + 1)
+  );
 </script>
 
 {#if totalPageCount > 1}
@@ -16,9 +20,9 @@
       {#if pageNumber === currentPage}
         <span>{pageNumber}</span>
       {:else}
-        <a href={`${base}/blog/page/${pageNumber}`} class="jumpy-link"
-          >{pageNumber}</a
-        >
+        <a href={`${base}/blog/page/${pageNumber}`} class="jumpy-link">
+          {pageNumber}
+        </a>
       {/if}
     {/each}
   </section>

@@ -3,6 +3,8 @@
   import Footer from '$lib/components/footer.svelte';
   import { BLOG_DOMAIN, BLOG_URL } from '$lib/blog-metadata';
   import './app.scss';
+
+  let { children } = $props();
 </script>
 
 <svelte:head>
@@ -17,6 +19,6 @@
 
 <Header />
 
-<slot />
+{@render children()}
 
 <Footer />

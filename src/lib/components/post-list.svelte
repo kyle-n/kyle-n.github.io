@@ -3,7 +3,7 @@
   import type { PostLink } from '$lib/types';
   import PostDate from './post-date.svelte';
 
-  export let posts: PostLink[];
+  let { posts }: { posts: PostLink[] } = $props();
 </script>
 
 {#each posts as post (post.postPath)}

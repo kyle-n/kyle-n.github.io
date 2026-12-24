@@ -7,9 +7,9 @@
   import PostList from '$lib/components/post-list.svelte';
   import type { ResolvedKeywordPosts } from '$lib/types';
 
-  export let data: ResolvedKeywordPosts;
-  const title = `#${data.keyword}`;
-  const description = `Posts tagged ${title}`;
+  let { data }: { data: ResolvedKeywordPosts } = $props();
+  let title = $derived(`#${data.keyword}`);
+  let description = $derived(`Posts tagged ${title}`);
 </script>
 
 <PageTitle {title} />

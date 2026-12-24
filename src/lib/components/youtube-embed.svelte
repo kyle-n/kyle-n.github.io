@@ -1,7 +1,7 @@
 <script lang="ts">
-  export let id: string;
+  let { id }: { id: string } = $props();
 
-  const src = `https://www.youtube-nocookie.com/embed/${id}`;
+  let src = $derived(`https://www.youtube-nocookie.com/embed/${id}`);
 </script>
 
 <iframe

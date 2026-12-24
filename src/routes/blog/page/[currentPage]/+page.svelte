@@ -10,7 +10,7 @@
   import CanonicalUrl from '$lib/components/canonical-url.svelte';
   import BuildTimePublishDate from '$lib/components/build-time-publish-date.svelte';
 
-  export let data: ResolvedPaginatedBlogPostList;
+  let { data }: { data: ResolvedPaginatedBlogPostList } = $props();
 </script>
 
 <PageTitle title="Blog" />

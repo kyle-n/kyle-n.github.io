@@ -1,9 +1,9 @@
 <script lang="ts">
   import { BLOG_URL } from '$lib/blog-metadata';
 
-  export let path: string;
+  let { path }: { path: string } = $props();
 
-  let href = `${BLOG_URL}${path}`;
+  let href = $derived(`${BLOG_URL}${path}`);
 </script>
 
 <svelte:head>

@@ -1,16 +1,20 @@
 <script lang="ts">
   import { base } from '$app/paths';
   import { getRelatedPosts } from '$lib/post-handlers';
-  import type { PostLink } from '$lib/types';
 
-  export let parentPostKeywords: string | undefined;
-  export let parentPostTitle: string;
-  export let parentPostRelatedLinks: Record<string, string> | undefined;
+  let {
+    parentPostKeywords,
+    parentPostTitle,
+    parentPostRelatedLinks
+  }: {
+    parentPostKeywords?: string;
+    parentPostTitle: string;
+    parentPostRelatedLinks?: Record<string, string>;
+  } = $props();
 
-  let gettingRelatedPosts: Promise<PostLink[]>;
-  $: {
-    gettingRelatedPosts = getRelatedPosts(parentPostTitle, parentPostKeywords);
-  }
+  let gettingRelatedPosts = $derived(
+    getRelatedPosts(parentPostTitle, parentPostKeywords)
+  );
 </script>
 
 {#await gettingRelatedPosts then relatedPosts}

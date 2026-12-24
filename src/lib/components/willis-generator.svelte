@@ -1,7 +1,7 @@
 <script lang="ts">
   import { generateTitle } from '$lib/willis';
 
-  let title = '';
+  let title = $state('');
   function updateTitle() {
     title = generateTitle();
   }
@@ -9,7 +9,7 @@
 
 <div id="willis-title-box">{title}</div>
 
-<button id="willis-button" on:click={updateTitle}>Generate title</button>
+<button id="willis-button" onclick={updateTitle}>Generate title</button>
 
 <style>
   #willis-title-box {

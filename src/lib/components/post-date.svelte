@@ -2,13 +2,11 @@
   import { getCorrectedPostDate } from '$lib/post-handlers';
   import dayjs from 'dayjs';
 
-  export let date: Date | string;
+  let { date }: { date: Date | string } = $props();
 
-  let formattedPostDate: string;
-  $: {
-    const dateWithTimezoneOffset = getCorrectedPostDate(date);
-    formattedPostDate = dayjs(dateWithTimezoneOffset).format('MMMM D, YYYY');
-  }
+  let formattedPostDate = $derived(
+    dayjs(getCorrectedPostDate(date)).format('MMMM D, YYYY')
+  );
 </script>
 
 <div class="formatted-post-date">{formattedPostDate}</div>

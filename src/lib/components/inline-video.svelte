@@ -1,9 +1,9 @@
 <script lang="ts">
   import { base } from '$app/paths';
 
-  export let filename: string;
+  let { filename }: { filename: string } = $props();
 
-  $: src = `${base}/video/${filename}`;
+  let src = $derived(`${base}/video/${filename}`);
 </script>
 
 <div>

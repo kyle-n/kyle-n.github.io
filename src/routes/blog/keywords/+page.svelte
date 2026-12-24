@@ -7,7 +7,7 @@
   import CanonicalUrl from '$lib/components/canonical-url.svelte';
   import BuildTimePublishDate from '$lib/components/build-time-publish-date.svelte';
 
-  export let data: ResolvedKeywordList;
+  let { data }: { data: ResolvedKeywordList } = $props();
 </script>
 
 <PageTitle title="Keywords" />

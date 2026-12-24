@@ -2,16 +2,18 @@
   import { base } from '$app/paths';
   import { BLOG_URL } from '$lib/blog-metadata';
 
-  export let filename: string;
-  export let alt: string | undefined = undefined;
-  export let hideImage: boolean = false;
+  let {
+    filename,
+    alt,
+    hideImage = false
+  }: {
+    filename: string;
+    alt?: string;
+    hideImage?: boolean;
+  } = $props();
 
-  let content: string;
-  let src: string;
-  $: {
-    src = `${base}/img/${filename}`;
-    content = `${BLOG_URL}/img/${filename}`;
-  }
+  let src = $derived(`${base}/img/${filename}`);
+  let content = $derived(`${BLOG_URL}/img/${filename}`);
 </script>
 
 <svelte:head>

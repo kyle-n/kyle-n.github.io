@@ -9,7 +9,7 @@
   import PublishDate from '$lib/components/publish-date.svelte';
   import RelatedPosts from '$lib/components/related-posts.svelte';
   import type { ResolvedBlogPost } from '$lib/types';
-  export let data: ResolvedBlogPost;
+  let { data }: { data: ResolvedBlogPost } = $props();
 </script>
 
 <PageTitle title={data.metadata.title} />
@@ -34,7 +34,7 @@
     <DefaultLeadImage />
   {/if}
   <div>
-    <svelte:component this={data.content} />
+    <data.content />
   </div>
 </article>
 <RelatedPosts
