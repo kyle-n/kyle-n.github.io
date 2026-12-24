@@ -1,8 +1,10 @@
+import { createRequire } from 'node:module';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 import type { Plugin } from 'vite';
 import { mdsvex } from 'mdsvex';
 import type { NodeView } from 'mdsvex';
+import type { Highlighter } from 'mdsvex/highlight';
 import { anchors } from '@mdsvex/plugin-anchors';
 import { external_links } from '@mdsvex/plugin-external-links';
 import { references } from '@mdsvex/plugin-references';
@@ -85,6 +87,65 @@ const jsdomSyncWorkerStub: Plugin = {
   }
 };
 
+const require = createRequire(import.meta.url);
+
+// mdsvex 0.x bundled prismjs, and the site's prism-vs/prism-xonokai themes
+// style its .token.* classes; 1.2's built-in twinkleplop emits .tok.* classes
+// instead, which no stylesheet here covers. Highlight with prismjs directly
+// to restore the pre-migration markup.
+const Prism = require('prismjs') as typeof import('prismjs');
+// grammars for the languages used in posts (core provides markup/html/xml,
+// css, clike and javascript)
+require('prismjs/components/prism-typescript.js');
+require('prismjs/components/prism-jsx.js');
+require('prismjs/components/prism-tsx.js');
+require('prismjs/components/prism-bash.js');
+require('prismjs/components/prism-powershell.js');
+require('prismjs/components/prism-json.js');
+require('prismjs/components/prism-yaml.js');
+require('prismjs/components/prism-sql.js');
+require('prismjs/components/prism-swift.js');
+require('prismjs/components/prism-markdown.js');
+require('prism-svelte');
+
+// fence language -> prismjs grammar name; anything else renders plain
+const grammarFor: Record<string, string> = {
+  ts: 'typescript',
+  tsx: 'tsx',
+  html: 'markup',
+  xml: 'markup',
+  javascript: 'javascript',
+  js: 'javascript',
+  svelte: 'svelte',
+  swift: 'swift',
+  sh: 'bash',
+  shell: 'bash',
+  bash: 'bash',
+  powershell: 'powershell',
+  markdown: 'markdown',
+  md: 'markdown',
+  json: 'json',
+  css: 'css',
+  yaml: 'yaml',
+  yml: 'yaml',
+  sql: 'sql'
+};
+
+const highlightCode: Highlighter = (code, { lang, inline }) => {
+  if (inline) {
+    return null;
+  }
+  const language = lang.toLowerCase();
+  const grammar = grammarFor[language] ?? language;
+  const definition = Prism.languages[grammar];
+  // the languages map also carries helper functions (extend, insertBefore...)
+  if (typeof definition !== 'object') {
+    return null;
+  }
+  const highlighted = Prism.highlight(code, definition, grammar);
+  return `<pre class="language-${language}"><code class="language-${language}">${highlighted}</code></pre>`;
+};
+
 export default defineConfig({
   plugins: [
     jsdomSyncWorkerStub,
@@ -96,6 +157,8 @@ export default defineConfig({
       heading_ids: true,
       // 0.x ran smartypants by default
       smart_punctuation: true,
+      // 0.x bundled prismjs; emit the same .token.* markup the themes expect
+      highlight: highlightCode,
       // stands in for @pondorasti/remark-img-links
       rewrite(url, { type }) {
         if (type === 'image') {
