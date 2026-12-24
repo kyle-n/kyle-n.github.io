@@ -235,9 +235,7 @@ async function convertYouTubeEmbedsToLinks(dom: JSDOM): Promise<void> {
       youtubeEmbedComponentTextNodes.push(walker.currentNode);
     }
   }
-  const files = import.meta.glob('../../lib/components/youtube-embed.svelte', {
-    as: 'svelte'
-  });
+  const files = import.meta.glob('../../lib/components/youtube-embed.svelte');
   const component = (await Object.values(files)[0]()) as {
     default: Component<{ id: string }>;
   };
@@ -308,9 +306,7 @@ async function convertVideoComponentsToVideos(dom: JSDOM): Promise<void> {
       videoComponentTextNodes.push(walker.currentNode);
     }
   }
-  const files = import.meta.glob('../../lib/components/inline-video.svelte', {
-    as: 'svelte'
-  });
+  const files = import.meta.glob('../../lib/components/inline-video.svelte');
   const component = (await Object.values(files)[0]()) as {
     default: Component<{ filename: string }>;
   };
