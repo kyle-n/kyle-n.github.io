@@ -12,7 +12,7 @@ Bitovi recently helped a client, [Moody's](https://www.moodys.com/ 'https://www.
 
 We performed several upgrades, including updating Angular to v21 and NestJS to v11. We also updated Tailwind and Moody's internal component library. Before starting, we built [agent skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview 'https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview') telling AI how to perform each upgrade. The skills included steps to complete, success criteria, and troubleshooting for common problems. When given to [Claude Code](https://www.anthropic.com/product/claude-code 'https://www.anthropic.com/product/claude-code') running [Sonnet 4.5](https://www.anthropic.com/news/claude-sonnet-4-5 'https://www.anthropic.com/news/claude-sonnet-4-5'), the agents were able to perform almost all of the upgrade process.
 
-## Background
+### Background
 
 Moody's uses the [backend for frontend pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends 'https://learn.microsoft.com/en-us/azure/architecture/patterns/backends-for-frontends'). Each of their frontends contains a NestJS backend that serves an Angular frontend. The backend provides caching, validation and a convenient place to gather data from other services.
 
@@ -20,7 +20,7 @@ Moody's had made several of these combo backend-frontend apps over time. They te
 
 The [first skill](https://gist.github.com/kyle-n/c3616de709f6f8a86265e47dea70caf8 'https://gist.github.com/kyle-n/c3616de709f6f8a86265e47dea70caf8') we made focused on updating Angular to 19 and Nest to 11. That put the apps on the latest major version of Nest, and a modern version of Angular. Updating Angular past 19 required upgrading their internal component library first, so this skill focused on just getting the apps to 19.
 
-## Breaking down the skill
+### Breaking down the skill
 
 The skill begins by providing initial requirements to the agent:
 
@@ -126,7 +126,7 @@ And finally, we have the agent build the project and fix any additional errors:
 >
 > 4.  Confirm no new warnings that indicate deprecated patterns
 
-## Results
+### Results
 
 This [skill](https://gist.github.com/kyle-n/c3616de709f6f8a86265e47dea70caf8 'https://gist.github.com/kyle-n/c3616de709f6f8a86265e47dea70caf8') successfully upgraded multiple projects on the first attempt. It simplified the update process tremendously.
 

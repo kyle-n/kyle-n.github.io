@@ -11,7 +11,7 @@ I see a certain opinion in computer nerd circles, especially among gamers. Basic
 
 This is unfair. Macs are reasonably priced, if you value what Apple is selling. Many people don't, and that's okay! But I want to lay out all the reasons why it is perfectly rational to drop several thousand dollars on a laptop that _seems_ the same as any Windows computer.
 
-## Intangibles
+### Intangibles
 
 The first thing you, the reader, should do is stop comparing laptops with a spreadsheet. This is not because Macs fare worse when directly compared to other PCs, but because spreadsheets _only capture things that fit in a spreadsheet_.
 
@@ -25,13 +25,13 @@ Simple spec comparisons often skip things Apple consumers value. With a Mac, for
 
 Many people do not value these things, and that's okay! But if you do, Apple is one of the few computer manufacturers that gets the details right.
 
-## Battery life
+### Battery life
 
 The single biggest reason to get a Mac in 2024 is the battery life. Apple Silicon Macs do not have the greatest graphics performance — for that you'll need a big NVIDIA desktop GPU — but they have insane _power-per-watt_.
 
 I can take my 16-inch M1 MacBook Pro to the coffee shop and work on it the whole day without a charger. I can juggle an IDE, multiple web browsers, Slack, Notion and Spotify at max brightness without worrying about my battery. Apple Silicon computers rarely ever turn on the fan or even get hot. They are long-lasting, cool _and_ performant.
 
-## macOS
+### macOS
 
 Macs are also the only way to use macOS, which an excellent desktop operating system for productivity. Linux is a phenomenal server OS, Windows is [best at gaming](https://kylenazario.com/blog/windows-vs-mac-gaming) and macOS is great for work.
 
@@ -39,7 +39,7 @@ macOS is a Unix-like OS with first-class support for almost every command-line u
 
 I'm also personally invested in the Apple ecosystem. macOS is the only place to run my [favorite Markdown editor](https://www.bywordapp.com), iMessage, Apple Photos and Safari, [my favorite browser](https://kylenazario.com/blog/safari-extensions-should-be-easier). I like that my clipboard and tabs sync from my iPhone (I know there are ways to do this with Android and Windows).
 
-## Support
+### Support
 
 While Macs are high quality, reliable machines, they are ultimately just computers. Computers break. Apple's computers break less, but when it happens, it's nice to have access to a support system that will get me working again quickly.
 
@@ -47,7 +47,7 @@ For example, my work MacBook Pro began randomly shutting down. It was not ideal,
 
 Part of the price of a Mac is Apple's worldwide network of stores and support centers. This may not seem like a significant benefit, until you need it.
 
-## Conclusion
+### Conclusion
 
 I don't meant to defend all of Apple's pricing. Their upcharges for RAM and storage upgrades are painful.
 
