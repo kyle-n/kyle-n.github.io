@@ -135,6 +135,8 @@ Set-Content -Path api-key -Value $key -Encoding ascii
 
 Honestly, I delegated all of this work to Codex. I just asked it to set me up with Qwen4 and Basalt.
 
-My setup uses the Qwen4 2.50 model with just 64K in the context window, which has worse performance but fits better within my 5080's VRAM. In testing, I found it was very fast and responsive. It's not very smart, though. Feels like using GPT 6 Luna.
+My setup uses the Qwen4 2.50 model with just 64K in the context window, which has worse performance but fits better within my 5080's VRAM. In testing, I found it was very fast and responsive. It's not very smart, though. Feels like using GPT 6 Luna, but more chatty (derogatory).
+
+The small context window also triggers compaction frequently. Buy more than 16 GB of RAM for your gaming PCs, folks. 
 
 Fitting the model into VRAM also saves a little wear and tear on your SSD. I tried a larger model originally, and found it barely touched my GPU. It had to keep the model weights and other content written to disk, so my SSD was almost always at max usage.
