@@ -19,7 +19,7 @@
 <div>
   <h2>Keywords</h2>
   <ul>
-    {#each data.keywords as keyword}
+    {#each data.keywords as keyword (keyword)}
       <li>
         <a href={`${base}/blog/keyword/${keyword}`}>#{keyword}</a>
       </li>

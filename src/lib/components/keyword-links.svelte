@@ -13,7 +13,7 @@
 
 {#if keywords}
   <div class="keyword-links">
-    {#each keywordList as keyword}
+    {#each keywordList as keyword (keyword)}
       <a href={base + '/blog/keyword/' + keyword} class="jumpy-link"
         >#{keyword}</a
       >

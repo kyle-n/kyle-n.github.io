@@ -6,7 +6,7 @@
   export let posts: PostLink[];
 </script>
 
-{#each posts as post}
+{#each posts as post (post.postPath)}
   <div class="post-preview">
     <a href={base + '/blog/' + post.postPath}>
       <h3>{post.metadata.title}</h3>

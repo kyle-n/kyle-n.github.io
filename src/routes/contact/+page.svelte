@@ -41,7 +41,7 @@
 <h2>Contact</h2>
 <main>
   <ul>
-    {#each accounts as { name, href }}
+    {#each accounts as { name, href } (href)}
       <li>
         <a {href} target="_blank" rel="noopener noreferrer">
           {name}

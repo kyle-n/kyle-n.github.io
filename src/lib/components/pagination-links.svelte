@@ -12,7 +12,7 @@
 
 {#if totalPageCount > 1}
   <section>
-    {#each pageNumbers as pageNumber}
+    {#each pageNumbers as pageNumber (pageNumber)}
       {#if pageNumber === currentPage}
         <span>{pageNumber}</span>
       {:else}

@@ -15,7 +15,7 @@
 <header>
   <h1>{BLOG_TITLE}</h1>
   <nav>
-    {#each navLinks as { name, href }}
+    {#each navLinks as { name, href } (href)}
       <a {href} class="jumpy-link">{name}</a>
     {/each}
   </nav>
