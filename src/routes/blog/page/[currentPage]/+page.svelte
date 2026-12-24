@@ -1,14 +1,14 @@
 <script lang="ts">
-  import PageDescription from '$lib/components/page-description.svelte';
-  import PageTitle from '$lib/components/page-title.svelte';
-  import PostList from '$lib/components/post-list.svelte';
-  import RssLink from '$lib/components/rss-link.svelte';
-  import PaginationLinks from '$lib/components/pagination-links.svelte';
-  import type { ResolvedPaginatedBlogPostList } from '$lib/types';
-  import AllKeywordsLink from '$lib/components/all-keywords-link.svelte';
-  import DefaultLeadImage from '$lib/components/default-lead-image.svelte';
-  import CanonicalUrl from '$lib/components/canonical-url.svelte';
-  import BuildTimePublishDate from '$lib/components/build-time-publish-date.svelte';
+  import PageDescription from '#lib/components/page-description.svelte';
+  import PageTitle from '#lib/components/page-title.svelte';
+  import PostList from '#lib/components/post-list.svelte';
+  import RssLink from '#lib/components/rss-link.svelte';
+  import PaginationLinks from '#lib/components/pagination-links.svelte';
+  import type { ResolvedPaginatedBlogPostList } from '#lib/types.js';
+  import AllKeywordsLink from '#lib/components/all-keywords-link.svelte';
+  import DefaultLeadImage from '#lib/components/default-lead-image.svelte';
+  import CanonicalUrl from '#lib/components/canonical-url.svelte';
+  import BuildTimePublishDate from '#lib/components/build-time-publish-date.svelte';
 
   let { data }: { data: ResolvedPaginatedBlogPostList } = $props();
 </script>

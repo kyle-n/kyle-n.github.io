@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { BLOG_IMAGE_FILENAME, BLOG_TITLE } from '$lib/blog-metadata';
+  import { BLOG_IMAGE_FILENAME, BLOG_TITLE } from '#lib/blog-metadata.js';
   import LeadImage from './lead-image.svelte';
 </script>
 

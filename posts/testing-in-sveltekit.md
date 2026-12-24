@@ -10,7 +10,7 @@ relatedLinks:
   Mastodon discussion: https://hachyderm.io/@kn/111301829286345500
 ---
 
-I recently rebuilt this blog in [SvelteKit](https://kit.svelte.dev) and [had a blast doing it]({base}/blog/full-content-rss-feed-with-sveltekit). As someone who's spent the past four years working on Angular apps, I enjoyed a lot about Svelte and SvelteKit. It gets the big things right, with one major exception.
+I recently rebuilt this blog in [SvelteKit](https://kit.svelte.dev) and [had a blast doing it](/blog/full-content-rss-feed-with-sveltekit). As someone who's spent the past four years working on Angular apps, I enjoyed a lot about Svelte and SvelteKit. It gets the big things right, with one major exception.
 
 That’s right, folks. We need to talk about testing.
 
@@ -70,7 +70,7 @@ My second concern is on the Svelte Testing Library’s [GitHub page](https://git
 
 I don't love this. Discord is terrible for support. It is hard to search, [inaccessible](https://drewdevault.com/2021/12/28/Dont-use-Discord-for-FOSS.html), [not private](https://sneak.berlin/20200220/discord-is-not-an-acceptable-choice-for-free-software-projects/) and [chaotic](https://kraktoos.com/posts/dont-use-discord-as-forum/). I get that it’s easier for small teams to just hang out on an app they already use and answer questions as they come in, but it's a mistake. [^1]
 
-[^1]: I’m aware Discord has a new, opt-in [forum-like UI](https://support.discord.com/hc/en-us/articles/4403205878423-Threads-FAQ) ([screenshot]({base}/img/discord-threads.webp)). The official Svelte Discord uses this, and it looks… fine. Svelte Testing Library doesn’t use it. Regardless, content in it doesn't show up on Google.
+[^1]: I’m aware Discord has a new, opt-in [forum-like UI](https://support.discord.com/hc/en-us/articles/4403205878423-Threads-FAQ) ([screenshot](/img/discord-threads.webp)). The official Svelte Discord uses this, and it looks… fine. Svelte Testing Library doesn’t use it. Regardless, content in it doesn't show up on Google.
 
 Discord is a step backward from using a public forum. Forum pages show up on Google. Forums also don’t require you to download a gamer chat app. That can be awkward in corporate environments! One of my clients doesn’t even allow Discord on their network.
 
@@ -122,8 +122,8 @@ I ran into this when I tried to test my related posts component. The component f
 // src/lib/components/related-posts.svelte
 <script lang="ts">
   import { base } from '$app/paths';
-  import { getRelatedPosts } from '$lib/post-handlers';
-  import type { PostLink } from '$lib/types';
+  import { getRelatedPosts } from '#lib/post-handlers';
+  import type { PostLink } from '#lib/types';
 
   export let parentPostKeywords: string | undefined;
   export let parentPostTitle: string;
@@ -147,7 +147,7 @@ Here’s how I had to test it:
 import { describe, test, expect, beforeEach, vi } from 'vitest';
 import { act, render, screen } from '@testing-library/svelte';
 import RelatedPosts from './related-posts.svelte';
-import type { PostLink } from '$lib/types';
+import type { PostLink } from '#lib/types';
 
 const { mockRelatedPosts } = vi.hoisted(() => ({
   mockRelatedPosts: [
@@ -168,11 +168,11 @@ const { mockRelatedPosts } = vi.hoisted(() => ({
 
 describe('RelatedPosts', () => {
   beforeEach(() => {
-    vi.mock('$lib/post-handlers');
+    vi.mock('#lib/post-handlers');
   });
 
   test('renders related posts', async () => {
-    vi.mock('$lib/post-handlers', () => {
+    vi.mock('#lib/post-handlers', () => {
       return {
         getRelatedPosts: vi.fn().mockResolvedValue(mockRelatedPosts)
       };
@@ -202,7 +202,3 @@ Again, maybe this is because I don't have as much experience with Testing Librar
 I really don’t want to be mean to Svelte Testing Library. Anybody doing open source work is a hero who deserves our love, support, and _money_. But as a consultant and someone who constantly pitches clients on technology, I would hesitate to suggest SvelteKit, because of testing.
 
 Which sucks! SvelteKit is great, and more people should use it.
-
-<script lang="ts">
-  import { base } from '$app/paths';
-</script>

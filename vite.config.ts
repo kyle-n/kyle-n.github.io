@@ -1,10 +1,13 @@
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
+import type { Plugin } from 'vite';
 import { mdsvex } from 'mdsvex';
 import type { NodeView } from 'mdsvex';
 import { anchors } from '@mdsvex/plugin-anchors';
 import { external_links } from '@mdsvex/plugin-external-links';
 import { references } from '@mdsvex/plugin-references';
+import adapter from '@sveltejs/adapter-cloudflare';
+import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 
 const dev = process.argv.includes('dev');
 let BLOG_URL;
@@ -56,8 +59,35 @@ const referenceLinkRels = {
   }
 };
 
+// jsdom resolves its sync-XHR worker file with a module-scope
+// require.resolve(). Rolldown's ESM server output rewrites that to
+// __require.resolve(...), but the CJS interop shim has no .resolve, so
+// loading the bundled chunk crashes before prerendering can run. The
+// sync-XHR path is never exercised by this pipeline, so stub the
+// resolution out; getSyncWorker() would only throw if it were used.
+const jsdomSyncWorkerStub: Plugin = {
+  name: 'jsdom_sync_worker_stub',
+  transform(code, id) {
+    if (!id.includes('/jsdom/lib/jsdom/living/xhr/XMLHttpRequest-impl.js')) {
+      return null;
+    }
+    const patched = code.replace(
+      /require\.resolve\(\s*["']\.\/xhr-sync-worker\.js["']\s*\)/,
+      'null'
+    );
+    if (patched === code) {
+      this.warn(
+        'jsdom_sync_worker_stub: expected require.resolve() call not found; jsdom may have changed'
+      );
+      return null;
+    }
+    return { code: patched, map: null };
+  }
+};
+
 export default defineConfig({
   plugins: [
+    jsdomSyncWorkerStub,
     mdsvex({
       extensions: ['.md'],
       // images are not imported as assets; rewrite() prefixes them instead
@@ -83,7 +113,13 @@ export default defineConfig({
         referenceLinkRels
       ]
     }),
-    sveltekit()
+    // Kit 3 moved svelte.config.js options into the plugin
+    sveltekit({
+      preprocess: [vitePreprocess()],
+      extensions: ['.svelte', '.md'],
+      inlineStyleThreshold: 1024,
+      adapter: adapter()
+    })
   ],
   build: {
     rollupOptions: {

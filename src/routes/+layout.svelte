@@ -1,7 +1,7 @@
 <script>
-  import Header from '$lib/components/header.svelte';
-  import Footer from '$lib/components/footer.svelte';
-  import { BLOG_DOMAIN, BLOG_URL } from '$lib/blog-metadata';
+  import Header from '#lib/components/header.svelte';
+  import Footer from '#lib/components/footer.svelte';
+  import { BLOG_DOMAIN, BLOG_URL } from '#lib/blog-metadata.js';
   import './app.scss';
 
   let { children } = $props();

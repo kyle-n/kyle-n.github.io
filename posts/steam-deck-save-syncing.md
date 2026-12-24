@@ -25,7 +25,7 @@ I implemented my own sync solution through Dropbox with these steps:
 6. Run this command:
 
 ```shell
-mklink /d "C:\\path\\to\\[saveFolder]" "C:\path\\to\\your\\Dropbox\\folder"
+mklink /d "C:\path\to\[saveFolder]" "C:\path\to\your\Dropbox\folder"
 ```
 
 This creates a shortcut so when your game saves, it will put the new save file in Dropbox.

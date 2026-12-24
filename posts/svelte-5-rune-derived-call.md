@@ -10,11 +10,7 @@ relatedLinks:
   Pull request merging first version of derived.by: https://github.com/sveltejs/svelte/pull/10240
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
-I previously wrote [runes in Svelte 5 needed improvement]({base}/blog/svelte-5-runes-impressions). One limitation I mentioned was that the `$derived()` rune accepted only [expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators) that evaluate to a value.
+I previously wrote [runes in Svelte 5 needed improvement](/blog/svelte-5-runes-impressions). One limitation I mentioned was that the `$derived()` rune accepted only [expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators) that evaluate to a value.
 
 > This is fine for short pieces of logic, but painful for calculating derived state with multiple steps. There's no way to split it up without using more than one `$derived` variable.
 

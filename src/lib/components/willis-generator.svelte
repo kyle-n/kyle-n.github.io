@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { generateTitle } from '$lib/willis';
+  import { generateTitle } from '#lib/willis.js';
 
   let title = $state('');
   function updateTitle() {

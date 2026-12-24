@@ -1,6 +1,5 @@
 <script lang="ts">
-  import { base } from '$app/paths';
-  import { getRelatedPosts } from '$lib/post-handlers';
+  import { getRelatedPosts } from '#lib/post-handlers.js';
 
   let {
     parentPostKeywords,
@@ -29,7 +28,7 @@
         {/each}
         {#each relatedPosts as post (post.postPath)}
           <li>
-            <a href={base + '/blog/' + post.postPath}>{post.metadata.title}</a>
+            <a href={'/blog/' + post.postPath}>{post.metadata.title}</a>
           </li>
         {/each}
       </ul>

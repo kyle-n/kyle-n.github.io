@@ -226,6 +226,7 @@ node_modules
 .env
 .sass-cache
 .svelte-kit
+.cloudflare
 .vercel
 .wrangler
 .dev.vars*

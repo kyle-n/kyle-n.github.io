@@ -12,7 +12,7 @@ I also spent some time adding an RSS feed with the full content of every post. A
 
 Let's be the change we want to see in the world and build a full-content RSS feed in SvelteKit.
 
-**Update Dec. 2023:** This guide is partially outdated. Please see the [updated version]({base}/blog/full-content-rss-feed-with-sveltekit-part-two).
+**Update Dec. 2023:** This guide is partially outdated. Please see the [updated version](/blog/full-content-rss-feed-with-sveltekit-part-two).
 
 ### Prerendering
 
@@ -49,7 +49,7 @@ import {
   BLOG_DESCRIPTION,
   BLOG_TITLE,
   BLOG_URL
-} from '$lib/blog-metadata';
+} from '#lib/blog-metadata';
 import { create } from 'xmlbuilder2';
 
 // prettier-ignore
@@ -125,7 +125,7 @@ The only thing missing are the posts.
 
 ### Loading post content
 
-I have a function in my `$lib` called `getAllPosts()`. This is adapted from [Josh Collinsworth's tutorial](https://joshcollinsworth.com/blog/build-static-sveltekit-markdown-blog):
+I have a function in my `#lib` called `getAllPosts()`. This is adapted from [Josh Collinsworth's tutorial](https://joshcollinsworth.com/blog/build-static-sveltekit-markdown-blog):
 
 ```typescript
 export async function getAllPosts(): Promise<PostLink[]> {
@@ -167,11 +167,7 @@ export type BlogPostMetadata = {
 };
 ```
 
-`BlogPostMetadata` has the properties it does because those are the things I write in the frontmatter of every blog post. For example, the Markdown file for [my AI post]({base}/blog/ai-browser-extension) has at the top:
-
-<script lang="ts">
-  import { base } from '$app/paths';
-</script>
+`BlogPostMetadata` has the properties it does because those are the things I write in the frontmatter of every blog post. For example, the Markdown file for [my AI post](/blog/ai-browser-extension) has at the top:
 
 ```yaml
 ---
@@ -317,9 +313,9 @@ Another issue I ran into was with image URLs. When I add an image within the bod
 <script lang="ts">import { base } from '$app/paths';</script>
 ```
 
-Writing `{base}` before every image URL is a pain in the ass, to be honest. [Get in touch]({base}/contact) if you have a better way.
+Writing `{base}` before every image URL is a pain in the ass, to be honest. [Get in touch](/contact) if you have a better way.
 
-**Update**: There is [a better way]({base}/blog/markdown-images-for-sveltekit-blogs).
+**Update**: There is [a better way](/blog/markdown-images-for-sveltekit-blogs).
 
 Using `{base}` in every image URL is also disadvantageous because Showdown does not understand it. The inline images URLs in your RSS feed will 404.
 
@@ -407,8 +403,8 @@ import {
   BLOG_DESCRIPTION,
   BLOG_TITLE,
   BLOG_URL
-} from '$lib/blog-metadata';
-import { getAllPosts, getCorrectedPostDate } from '$lib/post-handlers';
+} from '#lib/blog-metadata';
+import { getAllPosts, getCorrectedPostDate } from '#lib/post-handlers';
 import { create } from 'xmlbuilder2';
 import { JSDOM } from 'jsdom';
 import { readFile } from 'fs/promises';
@@ -496,4 +492,4 @@ async function getHtmlForPost(
 }
 ```
 
-The downside of this setup is if you use a Svelte component within your post, it will not render in the RSS feed (Showdown doesn't understand Svelte). If any Svelte experts (Sveltesperts?) know how to get an image component rendered in this feed, please [write in]({base}/contact).
+The downside of this setup is if you use a Svelte component within your post, it will not render in the RSS feed (Showdown doesn't understand Svelte). If any Svelte experts (Sveltesperts?) know how to get an image component rendered in this feed, please [write in](/contact).

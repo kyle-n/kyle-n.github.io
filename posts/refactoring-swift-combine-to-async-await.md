@@ -6,11 +6,7 @@ date: 2024-08-25
 keywords: tutorial, apple, swift, rxjs
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
-I recently released [JavaSnipt 2]({base}/blog/javasnipt-2), a faster and improved version of the best JavaScript blocker for Safari.
+I recently released [JavaSnipt 2](/blog/javasnipt-2), a faster and improved version of the best JavaScript blocker for Safari.
 
 One feature of JavaSnipt is users can block JS on a website by simply tapping Share > JavaSnipt. A modal pops up letting them know JS has been blocked on that site, then dismisses itself. After the user reloads the page (an iOS restriction), the JavaScript is gone.
 

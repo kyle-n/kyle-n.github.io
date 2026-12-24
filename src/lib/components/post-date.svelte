@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { getCorrectedPostDate } from '$lib/post-handlers';
+  import { getCorrectedPostDate } from '#lib/post-handlers.js';
   import dayjs from 'dayjs';
 
   let { date }: { date: Date | string } = $props();

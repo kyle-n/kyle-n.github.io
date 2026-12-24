@@ -1,6 +1,5 @@
 <script lang="ts">
-  import { base } from '$app/paths';
-  import { BLOG_URL } from '$lib/blog-metadata';
+  import { BLOG_URL } from '#lib/blog-metadata.js';
 
   let {
     filename,
@@ -12,7 +11,7 @@
     hideImage?: boolean;
   } = $props();
 
-  let src = $derived(`${base}/img/${filename}`);
+  let src = $derived(`/img/${filename}`);
   let content = $derived(`${BLOG_URL}/img/${filename}`);
 </script>
 

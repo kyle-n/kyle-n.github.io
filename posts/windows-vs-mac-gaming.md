@@ -11,7 +11,7 @@ relatedLinks:
 ---
 
 <script>
-  import YoutubeEmbed from '$lib/components/youtube-embed.svelte'
+  import YoutubeEmbed from '#lib/components/youtube-embed.svelte'
 </script>
 
 Five years ago, longtime Apple blogger John Gruber said on [a podcast](https://daringfireball.net/thetalkshow/2018/07/27/ep-226) that his son wanted a gaming PC and, after some discussion, he decided to buy him a Windows PC.

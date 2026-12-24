@@ -7,11 +7,7 @@ image: envelopes.webp
 caption: Via Stable Diffusion
 ---
 
-I try to spend my time on this blog showcasing [things I'm proud of]({base}/blog/keyword/showcase) - [cool side projects]({base}/blog/why-svelte), [AI tricks]({base}/blog/ai-browser-extension), [clever reactive programing]({base}/blog/angular-reactive-forms-rental-rates-servicecore), that kind of thing.
-
-<script>
-  import {base} from '$app/paths';
-</script>
+I try to spend my time on this blog showcasing [things I'm proud of](/blog/keyword/showcase) - [cool side projects](/blog/why-svelte), [AI tricks](/blog/ai-browser-extension), [clever reactive programing](/blog/angular-reactive-forms-rental-rates-servicecore), that kind of thing.
 
 But I also wanted to once, permanently, write down what happened to my least successful side project. It's the time I poured hundreds of hours into a terrible app no one used.
 

@@ -8,10 +8,6 @@ image: money-wfh.webp
 caption: CGDream.ai - "watercolor of a white male software engineer working from home. He has three computer monitors on his desk and each one has a dollar sign on the screen"
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
 I had to buy a new office chair last week. I was sitting in it, leaning back, and the frame snapped. I'm fine, but the chair's dead.
 
 I bought a [new one](https://www.amazon.com/gp/product/B091V81C8G/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1). Cost me $429 on Amazon dot com. Not the first piece of office equipment I've had to buy, having worked fully remotely since February 2020. The chair got me thinking, though - how much have I spent to be remote?
@@ -41,7 +37,7 @@ First, I added up the individual pieces of gear I've purchased over the last few
 
 Total: $3,486 in inflation-adjusted dollars. Considering I've worked remotely for over 4 years, that comes out to about $872 per year. Not bad!
 
-You could create a similar WFH setup more cheaply, too. [I have RSI]({base}/blog/fighting-rsi-injuries-developer), so I sprung for a standing desk, split keyboard and VESA mounts to bring my monitors to eye level.
+You could create a similar WFH setup more cheaply, too. [I have RSI](/blog/fighting-rsi-injuries-developer), so I sprung for a standing desk, split keyboard and VESA mounts to bring my monitors to eye level.
 
 I feel pretty good about having spent this little. Well, time to call it on this post and-
 

@@ -1,7 +1,5 @@
 <script lang="ts">
-  import { base } from '$app/paths';
-
-  const href = `${base}/blog/keywords`;
+  const href = '/blog/keywords';
 </script>
 
 <a {href}>#</a>

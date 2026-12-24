@@ -6,11 +6,7 @@ date: 2024-09-28
 keywords: angular, rxjs, tutorial
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
-Angular has spent the last few major releases refining [Signals](https://angular.dev/guide/signal), their new solution for [fine-grained reactivity](https://docs.solidjs.com/advanced-concepts/fine-grained-reactivity) without using [RxJS](https://rxjs.dev/) ([RxJS is too complicated]({base}/blog/svelte-from-angular-perspective-for-angular#no-rxjs)).
+Angular has spent the last few major releases refining [Signals](https://angular.dev/guide/signal), their new solution for [fine-grained reactivity](https://docs.solidjs.com/advanced-concepts/fine-grained-reactivity) without using [RxJS](https://rxjs.dev/) ([RxJS is too complicated](/blog/svelte-from-angular-perspective-for-angular#no-rxjs)).
 
 One of the coolest features of Signals is [`computed()`](https://angular.dev/guide/signals#computed-signals), which lets you derive new Signals from existing ones. To use the simplest example:
 
@@ -19,7 +15,7 @@ const name: WritableSignal<string> = signal('Reader');
 const greeting: Signal<string> = computed(() => `Hello, ${name()}!`);
 ```
 
-Computed Signals are an awesome tool in any developer's toolbox because they let you derive state, which [prevents bugs]({base}/blog/computed-state-is-great). However, one part of the `computed()` API confused me initially: How do you create a computed Signal that is **asynchronous**?
+Computed Signals are an awesome tool in any developer's toolbox because they let you derive state, which [prevents bugs](/blog/computed-state-is-great). However, one part of the `computed()` API confused me initially: How do you create a computed Signal that is **asynchronous**?
 
 `computed()` will not accept an `async` callback. It also does not provide a `done()` function that can be called in a callback. You must synchronously return a value from your `computed()` callback.
 

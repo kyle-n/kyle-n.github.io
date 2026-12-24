@@ -7,7 +7,7 @@ keywords: film, best-movies, personal
 ---
 
 <script>
-  import YoutubeEmbed from '$lib/components/youtube-embed.svelte'
+  import YoutubeEmbed from '#lib/components/youtube-embed.svelte'
 </script>
 
 2025 was not great for movies. The [strikes](https://en.wikipedia.org/wiki/2023_Hollywood_labor_disputes) left little in the pipeline. What did come out was decent. Not great. But let's celebrate the good stuff anyway.

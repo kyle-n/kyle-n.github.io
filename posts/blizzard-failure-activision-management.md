@@ -8,7 +8,7 @@ caption: Carlos Gutiérrez, Flickr
 ---
 
 <script>
-  import YoutubeEmbed from '$lib/components/youtube-embed.svelte'
+  import YoutubeEmbed from '#lib/components/youtube-embed.svelte'
 </script>
 
 Blizzard is not what it used to be. The company once known for only releasing classics has stumbled lately. [_Diablo IV_](https://diablo4.blizzard.com/en-us/) earned [good reviews](https://www.metacritic.com/game/diablo-iv/), but [_Warcraft III: Reforged_](https://warcraft3.blizzard.com/en-us/) ([Metacritic: 59](https://warcraft3.blizzard.com/en-us/)) was so derided, the company [gave refunds to anyone who asked](https://www.ign.com/videos/blizzard-changes-refund-policy-for-warcraft-3-reforged-ign-news).

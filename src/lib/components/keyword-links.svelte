@@ -1,6 +1,4 @@
 <script lang="ts">
-  import { base } from '$app/paths';
-
   let { keywords }: { keywords?: string } = $props();
 
   let keywordList = $derived(
@@ -13,7 +11,7 @@
 {#if keywords}
   <div class="keyword-links">
     {#each keywordList as keyword (keyword)}
-      <a href={base + '/blog/keyword/' + keyword} class="jumpy-link">
+      <a href={'/blog/keyword/' + keyword} class="jumpy-link">
         #{keyword}
       </a>
     {/each}

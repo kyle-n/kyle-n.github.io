@@ -6,15 +6,11 @@ date: 2024-09-08
 keywords: angular, opinion, frontend
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
 As a consultant, you encounter common beliefs about Angular and its best practices. One of the most common is that you shouldn't use functions in component templates. I disagree with this! Using computed variables or functions (which are the same thing) in the template prevents code complexity with no downsides... if done correctly.
 
 ### Functions in the template prevent complexity
 
-I like using computed variables and functions in my Angular templates because they let me derive information from existing data without keeping duplicate state. To quote my [previous post]({base}/blog/computed-state-is-great) on the importance of computed state:
+I like using computed variables and functions in my Angular templates because they let me derive information from existing data without keeping duplicate state. To quote my [previous post](/blog/computed-state-is-great) on the importance of computed state:
 
 > Tracking state is like juggling flaming torches. Every piece you can derive is one fewer torch... Keep as little state as possible and derive the rest.
 
@@ -85,7 +81,7 @@ This is how we should write code all the time. As frontend developers, **state i
 
 ### What about performance?
 
-To cite the [previous post]({base}/blog/computed-state-is-great) again:
+To cite the [previous post](/blog/computed-state-is-great) again:
 
 > Optimize what matters. If you have a page with 5 instances of a component, the performance impact of deriving some state every re-render is negligible.
 >

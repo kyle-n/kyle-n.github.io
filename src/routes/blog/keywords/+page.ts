@@ -1,5 +1,5 @@
-import { getAllPosts } from '$lib/post-handlers';
-import type { ResolvedKeywordList } from '$lib/types';
+import { getAllPosts } from '#lib/post-handlers.js';
+import type { ResolvedKeywordList } from '#lib/types.js';
 
 export async function load(): Promise<ResolvedKeywordList> {
   const allPosts = await getAllPosts();

@@ -6,12 +6,12 @@
     BLOG_AUTHOR_INSTAGRAM,
     BLOG_AUTHOR_LINKEDIN,
     BLOG_AUTHOR_MASTODON
-  } from '$lib/blog-metadata';
-  import BuildTimePublishDate from '$lib/components/build-time-publish-date.svelte';
-  import CanonicalUrl from '$lib/components/canonical-url.svelte';
-  import DefaultLeadImage from '$lib/components/default-lead-image.svelte';
-  import PageDescription from '$lib/components/page-description.svelte';
-  import PageTitle from '$lib/components/page-title.svelte';
+  } from '#lib/blog-metadata.js';
+  import BuildTimePublishDate from '#lib/components/build-time-publish-date.svelte';
+  import CanonicalUrl from '#lib/components/canonical-url.svelte';
+  import DefaultLeadImage from '#lib/components/default-lead-image.svelte';
+  import PageDescription from '#lib/components/page-description.svelte';
+  import PageTitle from '#lib/components/page-title.svelte';
 
   const accounts = [
     { name: 'Email', href: `mailto:${BLOG_AUTHOR_EMAIL}` },

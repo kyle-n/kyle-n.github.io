@@ -1,5 +1,5 @@
-import { BLOG_URL } from '$lib/blog-metadata';
-import { getAllPosts, getCorrectedPostDate } from '$lib/post-handlers';
+import { BLOG_URL } from '#lib/blog-metadata.js';
+import { getAllPosts, getCorrectedPostDate } from '#lib/post-handlers.js';
 import { create } from 'xmlbuilder2';
 
 export const prerender = true;

@@ -6,15 +6,11 @@ keywords: svelte, angular, opinion
 image: angular-svelte.webp
 ---
 
-<script lang="ts">
-  import { base } from '$app/paths';
-</script>
-
 Last year, I rewrote this blog in [SvelteKit](https://kit.svelte.dev). It was a nice change of pace from my day job helping clients build Angular apps (please [get in touch](https://www.bitovi.com/services/frontend-development-consulting) if you need help!).
 
 As someone who's been Angular-focused for the last four and a half years, I found SvelteKit great in most ways and lacking in others. This post will be for Angular devs - you don't need to know anything about Svelte.
 
-(I have a [separate post for Svelte devs]({base}/blog/svelte-from-angular-perspective-for-svelte) with my impressions.)
+(I have a [separate post for Svelte devs](/blog/svelte-from-angular-perspective-for-svelte) with my impressions.)
 
 ### Simplicity
 
@@ -124,9 +120,9 @@ Our team lead, who's been in the industry for years, sighed. "For most people, f
 
 Now let's talk about [RxJS](https://rxjs.dev).
 
-For a long time, Angular's only tool for reactivity was RxJS. It's amazing. You can write logic in a powerful, declarative way that avoids whole categories of bugs. You can create [complex flows]({base}/blog/angular-reactive-forms-rental-rates-servicecore) with minimal state.
+For a long time, Angular's only tool for reactivity was RxJS. It's amazing. You can write logic in a powerful, declarative way that avoids whole categories of bugs. You can create [complex flows](/blog/angular-reactive-forms-rental-rates-servicecore) with minimal state.
 
-The problem with RxJS is, to quote my team lead, it's just [too hard to learn]({base}/blog/rxjs-land-of-paradoxes). Even figuring out the difference between [`map`](https://rxjs.dev/api/operators/map) and [`mergeMap`](https://rxjs.dev/api/operators/mergeMap) is challenging for new devs.
+The problem with RxJS is, to quote my team lead, it's just [too hard to learn](/blog/rxjs-land-of-paradoxes). Even figuring out the difference between [`map`](https://rxjs.dev/api/operators/map) and [`mergeMap`](https://rxjs.dev/api/operators/mergeMap) is challenging for new devs.
 
 Fortunately or unfortunately, RxJS is everywhere in Angular. You can skate by for a while without knowing it [^1], but at a certain point it's required and a significant barrier to entry.
 
@@ -136,7 +132,7 @@ Angular has announced it, like every other frontend framework, is adopting a ver
 
 That process could take years. Until then, newbies will have to learn Observables don't run unless you subscribe to them (except for the [ones that do](https://www.decodedfrontend.io/hot-vs-cold-observable-in-rxjs/#:~:text=When%20the%20data%20source%20is,when%20we%20subscribe%20to%20them.)).
 
-SvelteKit, conversely, is [going straight to Signals (aka runes)](https://svelte.dev/blog/runes). SvelteKit is young enough and small enough to just adopt them in Svelte 5. Though I [wish runes were better]({base}/blog/svelte-5-runes-impressions), they give SvelteKit 90% of the functionality of RxJS at 10% of the complexity.
+SvelteKit, conversely, is [going straight to Signals (aka runes)](https://svelte.dev/blog/runes). SvelteKit is young enough and small enough to just adopt them in Svelte 5. Though I [wish runes were better](/blog/svelte-5-runes-impressions), they give SvelteKit 90% of the functionality of RxJS at 10% of the complexity.
 
 If you want Signals without waiting years for Angular to update every part of the framework to use them, try Svelte.
 
@@ -148,9 +144,9 @@ Using Svelte, however, made me appreciate Angular testing more. Major system mod
 
 Testing also gets significant attention from the Angular team! TestBed is built into the framework and gets updated with Angular. The team is [adding support for Jest](https://blog.angular.io/moving-angular-cli-to-jest-and-web-test-runner-ef85ef69ceca). They have also worked on [speeding up tests](https://github.com/angular/angular/issues/12409) for years.
 
-Svelte outsources testing to [Testing Library](https://testing-library.com), a large open source test suite with versions for each framework. The [Svelte Testing Library](https://testing-library.com/docs/svelte-testing-library/intro)... [could be better]({base}/blog/testing-in-sveltekit). Documentation is sparse. Support is limited to one Discord. A Discord! One of my Angular clients blocked Discord on their network.
+Svelte outsources testing to [Testing Library](https://testing-library.com), a large open source test suite with versions for each framework. The [Svelte Testing Library](https://testing-library.com/docs/svelte-testing-library/intro)... [could be better](/blog/testing-in-sveltekit). Documentation is sparse. Support is limited to one Discord. A Discord! One of my Angular clients blocked Discord on their network.
 
-As I wrote in a [previous post]({base}/blog/testing-in-sveltekit):
+As I wrote in a [previous post](/blog/testing-in-sveltekit):
 
 > The Discord and GitHub issues don’t have much activity. Plenty of people with problems, and lots left unfixed.
 

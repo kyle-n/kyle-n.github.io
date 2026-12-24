@@ -1,7 +1,5 @@
 <script lang="ts">
-  import { base } from '$app/paths';
-
-  const href = base + '/rss.xml';
+  const href = '/rss.xml';
 </script>
 
 <a {href} target="_blank" title="RSS feed">

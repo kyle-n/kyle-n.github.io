@@ -8,7 +8,7 @@ keywords: film
 ---
 
 <script lang="ts">
-  import WillisGenerator from '$lib/components/willis-generator.svelte'
+  import WillisGenerator from '#lib/components/willis-generator.svelte'
 </script>
 
 As pointed out in Blank Check's [_Glass_ episode](https://soundcloud.com/griffin-and-david-present/glass), Bruce Willis has been in a lot of weird and bad movies. Meet his quote and he'll appear in your knockoff of a knockoff of _Taken_.

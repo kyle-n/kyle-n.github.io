@@ -1,14 +1,14 @@
 <script lang="ts">
-  import CanonicalUrl from '$lib/components/canonical-url.svelte';
-  import DefaultLeadImage from '$lib/components/default-lead-image.svelte';
-  import KeywordLinks from '$lib/components/keyword-links.svelte';
-  import LeadImage from '$lib/components/lead-image.svelte';
-  import PageDescription from '$lib/components/page-description.svelte';
-  import PageTitle from '$lib/components/page-title.svelte';
-  import PostDate from '$lib/components/post-date.svelte';
-  import PublishDate from '$lib/components/publish-date.svelte';
-  import RelatedPosts from '$lib/components/related-posts.svelte';
-  import type { ResolvedBlogPost } from '$lib/types';
+  import CanonicalUrl from '#lib/components/canonical-url.svelte';
+  import DefaultLeadImage from '#lib/components/default-lead-image.svelte';
+  import KeywordLinks from '#lib/components/keyword-links.svelte';
+  import LeadImage from '#lib/components/lead-image.svelte';
+  import PageDescription from '#lib/components/page-description.svelte';
+  import PageTitle from '#lib/components/page-title.svelte';
+  import PostDate from '#lib/components/post-date.svelte';
+  import PublishDate from '#lib/components/publish-date.svelte';
+  import RelatedPosts from '#lib/components/related-posts.svelte';
+  import type { ResolvedBlogPost } from '#lib/types.js';
   let { data }: { data: ResolvedBlogPost } = $props();
 </script>
 

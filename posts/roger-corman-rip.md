@@ -7,7 +7,7 @@ image: corman.webp
 ---
 
 <script>
-  import YoutubeEmbed from '$lib/components/youtube-embed.svelte'
+  import YoutubeEmbed from '#lib/components/youtube-embed.svelte'
 </script>
 
 [Roger Corman died today](https://www.hollywoodreporter.com/movies/movie-news/roger-corman-dead-independent-director-producer-king-of-the-b-1235896846/). I recommend his [obituary](https://www.hollywoodreporter.com/movies/movie-news/roger-corman-dead-independent-director-producer-king-of-the-b-1235896846/) in _The Hollywood Reporter_, which is a fair and respectful overview of his life. Basically, Corman made a _lot_ of bad movies. He was polite, kind, and unpretentious. You can’t be when you’re producing [_Night of the Blood Beast_](https://en.wikipedia.org/wiki/Night_of_the_Blood_Beast).

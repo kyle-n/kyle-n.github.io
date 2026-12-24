@@ -1,15 +1,11 @@
 <script lang="ts">
-  import { base } from '$app/paths';
-  import { BLOG_TITLE } from '$lib/blog-metadata';
+  import { BLOG_TITLE } from '#lib/blog-metadata.js';
 
   const navLinks = [
     { name: 'Home', href: '/' },
     { name: 'Blog', href: '/blog/page/1' },
     { name: 'Contact', href: '/contact' }
-  ].map(link => ({
-    ...link,
-    href: base + link.href
-  }));
+  ];
 </script>
 
 <header>

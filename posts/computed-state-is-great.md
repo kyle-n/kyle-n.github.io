@@ -6,15 +6,11 @@ date: 2024-04-09
 keywords: frontend, angular, svelte
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
 Computed state is underrated in frontend development. It makes your code simpler, less buggy, and easier to maintain. All frontend developers should compute as much state as possible.
 
 ### Derived state, defined
 
-To quote a [previous post]({base}/blog/state-management-can-be-good):
+To quote a [previous post](/blog/state-management-can-be-good):
 
 > State is everything your app needs to keep track of for the current user.
 

@@ -8,11 +8,7 @@ caption: The room where you'll convince people.
 keywords: tutorial, teams
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
-At some point in any career as a software developer, you will want to convince your coworkers of something. Maybe you want to pay off tech debt next sprint. Maybe you've been sharing a test environment with the QA team, and you really want to build them their own. Maybe you want to use [a cool new framework]({base}/blog/svelte-from-angular-perspective-for-svelte) for the frontend.
+At some point in any career as a software developer, you will want to convince your coworkers of something. Maybe you want to pay off tech debt next sprint. Maybe you've been sharing a test environment with the QA team, and you really want to build them their own. Maybe you want to use [a cool new framework](/blog/svelte-from-angular-perspective-for-svelte) for the frontend.
 
 Doesn't matter. What matters is you lobby your coworkers in the way that _fits your organization_. If you don't, you are in for a world of hurt.
 
@@ -67,7 +63,7 @@ This setup has advantages. It can scale to large organizations and across many t
 
 ### How to effect change
 
-However, even the best group of decision-makers cannot forsee every eventuality. You, a front-line developer, may run into an issue that requires you to break the Rules. Maybe you can't code a feature without importing a large external library. Maybe you need microservices, or microservices are terrible for you. Maybe you just want to [use Svelte]({base}/blog/svelte-from-angular-perspective-for-angular) instead of React or Angular.
+However, even the best group of decision-makers cannot forsee every eventuality. You, a front-line developer, may run into an issue that requires you to break the Rules. Maybe you can't code a feature without importing a large external library. Maybe you need microservices, or microservices are terrible for you. Maybe you just want to [use Svelte](/blog/svelte-from-angular-perspective-for-angular) instead of React or Angular.
 
 The change doesn't matter. In a top-down organization, your manager or team lead will likely not be interested. Remember, grunt ideas take time away from delivering CEO ideas. This goes double for anything against the Rules.
 

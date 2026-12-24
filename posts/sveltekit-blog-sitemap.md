@@ -8,15 +8,11 @@ image: google-map-cartoon.webp
 caption: DALL-E 2 - "a map with the google logo in the upper left. Cute, cartoony, pastel colors"
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
 You can boost your SvelteKit blog's SEO by creating a [sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview). To quote Google's documentation:
 
 > A sitemap is a file where you provide information about the pages, videos, and other files on your site, and the relationships between them. Search engines like Google read this file to crawl your site more efficiently.
 
-Building a sitemap is similar to [creating an RSS feed]({base}/blog/full-content-rss-feed-with-sveltekit-part-two).
+Building a sitemap is similar to [creating an RSS feed](/blog/full-content-rss-feed-with-sveltekit-part-two).
 
 ### Steps
 
@@ -128,8 +124,8 @@ The [final version of `+server.ts`](https://github.com/kyle-n/kyle-n.github.io/b
 ```typescript
 // src/routes/sitemap.xml/+server.ts
 
-import { BLOG_URL } from '$lib/blog-metadata';
-import { getAllPosts } from '$lib/post-handlers';
+import { BLOG_URL } from '#lib/blog-metadata';
+import { getAllPosts } from '#lib/post-handlers';
 import { create } from 'xmlbuilder2';
 
 export const prerender = true;

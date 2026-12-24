@@ -7,15 +7,11 @@ keywords: svelte, angular, opinion
 image: angular-svelte.webp
 ---
 
-<script lang="ts">
-  import { base } from '$app/paths';
-</script>
-
 Last year, I rewrote this blog in [SvelteKit](https://kit.svelte.dev). It was a nice change of pace from my day job helping clients build Angular apps (please [get in touch](https://www.bitovi.com/services/frontend-development-consulting) if you need help!).
 
 As someone who's been Angular-focused for the last four and a half years, I found SvelteKit great in most ways and lacking in others. This post will be for Svelte devs - you don't need to know anything about Angular.
 
-(I have a [separate post for Angular devs]({base}/blog/svelte-from-angular-perspective-for-angular) with my Svelte impressions.)
+(I have a [separate post for Angular devs](/blog/svelte-from-angular-perspective-for-angular) with my Svelte impressions.)
 
 ### Simplicity
 
@@ -47,9 +43,9 @@ For a long time, Angular's only tool for reactivity was RxJS. It's a [reactive p
 
 Everything in RxJS is an object that emits events over time. Instead of you imperatively _telling_ Angular how to run, your code listens to those events and _reacts_ to them.
 
-I love reactive programming. You can write logic in a powerful, declarative way that avoids whole categories of bugs. You can do [awesome things]({base}/blog/angular-reactive-forms-rental-rates-servicecore) with minimal state.
+I love reactive programming. You can write logic in a powerful, declarative way that avoids whole categories of bugs. You can do [awesome things](/blog/angular-reactive-forms-rental-rates-servicecore) with minimal state.
 
-The problem with RxJS is, to quote my team lead, it's just [too hard to learn]({base}/blog/rxjs-land-of-paradoxes). Even figuring out the difference between [`map`](https://rxjs.dev/api/operators/map) and [`mergeMap`](https://rxjs.dev/api/operators/mergeMap) is challenging for new devs.
+The problem with RxJS is, to quote my team lead, it's just [too hard to learn](/blog/rxjs-land-of-paradoxes). Even figuring out the difference between [`map`](https://rxjs.dev/api/operators/map) and [`mergeMap`](https://rxjs.dev/api/operators/mergeMap) is challenging for new devs.
 
 Fortunately or unfortunately, RxJS is everywhere in Angular. You can skate by for a while without knowing it, but at a certain point it's required and a significant barrier to entry.
 
@@ -57,11 +53,11 @@ Angular has announced it, like every other frontend framework, is adopting a ver
 
 That process could take years. Until then, newbies will have to learn Observables don't run unless you subscribe to them (except for the [ones that do](https://www.decodedfrontend.io/hot-vs-cold-observable-in-rxjs/#:~:text=When%20the%20data%20source%20is,when%20we%20subscribe%20to%20them.)).
 
-SvelteKit, conversely, is [going straight to Signals](https://svelte.dev/blog/runes). I mean runes. SvelteKit is young enough and small enough to just adopt them in Svelte 5. Though I [wish runes were better]({base}/blog/svelte-5-runes-impressions), I like them. Runes give SvelteKit 90% of the functionality of RxJS at 10% of the complexity.
+SvelteKit, conversely, is [going straight to Signals](https://svelte.dev/blog/runes). I mean runes. SvelteKit is young enough and small enough to just adopt them in Svelte 5. Though I [wish runes were better](/blog/svelte-5-runes-impressions), I like them. Runes give SvelteKit 90% of the functionality of RxJS at 10% of the complexity.
 
 ### Testing
 
-It [makes me sweat]({base}/blog/testing-in-sveltekit) that unit and e2e tests are separate projects from SvelteKit. Testing is _crucial_, and SvelteKit outsources it to unpaid volunteers.
+It [makes me sweat](/blog/testing-in-sveltekit) that unit and e2e tests are separate projects from SvelteKit. Testing is _crucial_, and SvelteKit outsources it to unpaid volunteers.
 
 Angular, for all its faults, treats testing as a first-class concern. The test suite is built into the framework and gets updates from the dev team.
 

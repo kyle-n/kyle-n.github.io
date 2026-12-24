@@ -8,10 +8,6 @@ caption: By Will Buckner on Flickr
 keywords: gaming, opinion
 ---
 
-<script lang="ts">
-  import { base } from '$app/paths';
-</script>
-
 I recently watched [Dan Olsen](https://youtube.fandom.com/wiki/Folding_Ideas)'s magisterial video essay ["This Is Financial Advice,"](https://www.youtube.com/watch?v=5pYeoZaoWrA) in which he explains the cult of GameStop and Bed Bath & Beyond. To give a microscopic summary of a three-hour video, there is a large group of people who believe the stock of failing American mall retailer [GameStop](https://www.gamestop.com) is going to rise to stratospheric levels, making GME holders the wealthiest people on the planet. That's the tip of the iceberg. Watch the video.
 
 At the start of his essay, Olsen explains when GME true believers talk about "GameStop," they are not discussing the actual, literal retailer. They are referencing a vast belief system that the financial system is rigged (sure) and that they can beat it by buying GameStop stock (ehhhhh 🤔).
@@ -32,7 +28,7 @@ Let's go over the many, _many_ reasons GameStop will be smaller or dead in 10 ye
 
 ![A screenshot of this website's traffic analytics showing less than 25 views per post for the top posts](blog-traffic.webp)
 
-(Work hard, kids, and you too can get eight page views per week on your [review of Apple Watch podcast apps]({base}/blog/offline-podcast-watch-apps-ranked)!)
+(Work hard, kids, and you too can get eight page views per week on your [review of Apple Watch podcast apps](/blog/offline-podcast-watch-apps-ranked)!)
 
 **Are you going to talk about MOASS or [insert conspiracy here]?** No. We're staying in reality today. We're discussing the real store and real gaming industry.
 

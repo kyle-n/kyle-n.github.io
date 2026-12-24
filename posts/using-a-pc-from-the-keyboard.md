@@ -7,11 +7,7 @@ image: kb-stylized.webp
 keywords: personal
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
-Using a mouse aggravates [my RSI]({base}/blog/fighting-rsi-injuries-developer). I avoid it. I've found with a [split keyboard](https://ergodox-ez.com) and a natural arm position, I can type for long periods of time with minimal stress. So, I do everything through the keyboard.
+Using a mouse aggravates [my RSI](/blog/fighting-rsi-injuries-developer). I avoid it. I've found with a [split keyboard](https://ergodox-ez.com) and a natural arm position, I can type for long periods of time with minimal stress. So, I do everything through the keyboard.
 
 I use a few different tools to accomplish this. First, I have a dedicated button on my keyboard for activating [Homerow](https://www.homerow.app). Homerow lives in my menu bar and, when activated, highlights everything on screen that can be clicked. Type a one-to-three letter combination and Homerow will use the macOS Accessibility APIs to click that button / link / whatever. It sometimes chokes on my external monitor, unfortunately, but it is under active development and improving.
 

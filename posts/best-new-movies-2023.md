@@ -9,7 +9,7 @@ caption: Gemini - "Generate an image from the back of a movie theater. A Godzill
 ---
 
 <script>
-  import YoutubeEmbed from '$lib/components/youtube-embed.svelte'
+  import YoutubeEmbed from '#lib/components/youtube-embed.svelte'
 </script>
 
 This was a surprisingly good year for movies, and not just because of [Barbenheimer](https://en.wikipedia.org/wiki/Barbenheimer) (which has a Wikipedia page? Amazing). In between all the chuff were a couple really great movies.

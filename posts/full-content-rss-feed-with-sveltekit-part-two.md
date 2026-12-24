@@ -8,11 +8,7 @@ image: glowing-rss.webp
 caption: DALL-E 2 - "a glowing orange rss icon floating in the middle of a dark library"
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
-I previously blogged about [how to make an RSS feed for your SvelteKit blog with the full contents of every post]({base}/blog/full-content-rss-feed-with-sveltekit). That way, if someone opens your post in their [favorite RSS reader](https://netnewswire.com), they can read the whole thing without being forced to click through to your website.
+I previously blogged about [how to make an RSS feed for your SvelteKit blog with the full contents of every post](/blog/full-content-rss-feed-with-sveltekit). That way, if someone opens your post in their [favorite RSS reader](https://netnewswire.com), they can read the whole thing without being forced to click through to your website.
 
 However, in the two months since I wrote that post, I've actually improved my RSS feed quite a lot.
 
@@ -20,7 +16,7 @@ So, here's how you _really_ build an RSS feed generator in SvelteKit.
 
 ### Create a server route for rss.xml
 
-Many steps for this process have not changed. Open [the old guide]({base}/blog/full-content-rss-feed-with-sveltekit) and follow it until you get to the subtitle "Putting content in the feed." Stop there! If you install [Showdown.js](https://github.com/showdownjs/showdown), you've gone too far.
+Many steps for this process have not changed. Open [the old guide](/blog/full-content-rss-feed-with-sveltekit) and follow it until you get to the subtitle "Putting content in the feed." Stop there! If you install [Showdown.js](https://github.com/showdownjs/showdown), you've gone too far.
 
 ### Put content in the feed (in a better way)
 
@@ -33,7 +29,7 @@ import {
   BLOG_DESCRIPTION,
   BLOG_TITLE,
   BLOG_URL
-} from '$lib/blog-metadata';
+} from '#lib/blog-metadata';
 import { create } from 'xmlbuilder2';
 
 // ...
@@ -139,7 +135,7 @@ The Markdown has been parsed!
 
 #### Encode HTML tags in code examples
 
-If, like me, you use HTML code snippets in your blog posts, RSS readers will think they are real HTML and try to render them (see the [original guide]({base}/blog/full-content-rss-feed-with-sveltekit#escape-the-html) for more).
+If, like me, you use HTML code snippets in your blog posts, RSS readers will think they are real HTML and try to render them (see the [original guide](/blog/full-content-rss-feed-with-sveltekit#escape-the-html) for more).
 
 Suffice to say we should escape HTML code snippets to avoid rendering errors.
 

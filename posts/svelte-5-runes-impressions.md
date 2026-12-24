@@ -70,7 +70,7 @@ Runes bypass the problem by unifying change detection. There're only `$state` va
 
 #### No `$derived` callbacks
 
-**Update February 2024**: [This feature has been added]({base}/blog/svelte-5-rune-derived-call).
+**Update February 2024**: [This feature has been added](/blog/svelte-5-rune-derived-call).
 
 To create derived state in Svelte 5:
 
@@ -83,11 +83,7 @@ To create derived state in Svelte 5:
 
 The bit inside `$derived()`, `count * 2`, is a JavaScript [expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators). Expressions evaluate to a value.
 
-This is fine for short pieces of logic, but painful for calculating derived state with multiple steps. There's no way to split it up without using more than one `$derived` variable. I would love to be wrong about this. Please [let me know]({base}/contact) if I am.
-
-<script>
-  import {base} from '$app/paths';
-</script>
+This is fine for short pieces of logic, but painful for calculating derived state with multiple steps. There's no way to split it up without using more than one `$derived` variable. I would love to be wrong about this. Please [let me know](/contact) if I am.
 
 One workaround to use an [immediately invoked function expression](https://developer.mozilla.org/en-US/docs/Glossary/IIFE) (IIFE). Here's one I wrote for my Oscars fan site:
 

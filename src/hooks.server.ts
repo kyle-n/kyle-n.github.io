@@ -1,5 +1,5 @@
 import { minify } from 'html-minifier-terser';
-import { building } from '$app/environment';
+import { building } from '$app/env';
 
 export async function handle({ event, resolve }) {
   let page = '';

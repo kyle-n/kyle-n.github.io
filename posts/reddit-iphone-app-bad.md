@@ -8,7 +8,7 @@ image: reddit-stylized.webp
 ---
 
 <script>
-import InlineVideo from '$lib/components/inline-video.svelte'
+import InlineVideo from '#lib/components/inline-video.svelte'
 </script>
 
 It's been over a year since Reddit [killed](https://www.theverge.com/2023/6/8/23754616/reddit-third-party-apps-api-shutdown-rif-reddplanet-sync) all but [a few](https://www.theverge.com/2023/6/7/23752804/reddit-exempt-accessibility-apps-api-pricing-changes) third-party client apps, most notably [Apollo](<https://en.wikipedia.org/wiki/Apollo_(app)>) for iOS. In the time since Apollo's demise, I bit the bullet and started using the [official Reddit app for iOS](https://apps.apple.com/us/app/reddit/id1064216828). The only problem is Reddit's app sucks, and I hate it.

@@ -7,7 +7,7 @@ date: 2024-11-27
 ---
 
 <script>
-  import YoutubeEmbed from '$lib/components/youtube-embed.svelte'
+  import YoutubeEmbed from '#lib/components/youtube-embed.svelte'
 </script>
 
 I recently stumbled upon an incredible website, [SongMeanings.com](https://songmeanings.com). It includes a large database of lyrics for various songs with comments from users attempting to explain said lyrics.

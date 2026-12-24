@@ -8,10 +8,6 @@ image: fireworks.webp
 caption: DALL-E 2 - "a man sitting at a computer writing code. There is a city visible through his window with bright neon colors. There are fireworks going off outside the window for new year's eve. pixel art"
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
 2023 draws to a close. As I sit here, my partner and I are planning our New Year's Eve dinner with friends. Before I can blink, it'll be January 2024. A new year bearing a number that sounds like the setting of some sci-fi story. [_Akira_](<https://en.wikipedia.org/wiki/Akira_(1988_film)>) set its futuristic dystopia in 2019.
 
 But I digress. 2023 was an eventful year, filled with challenges and improvements.
@@ -22,7 +18,7 @@ At work, I spent the year helping clients with their frontends. I solved one par
 
 **Edit March 2024**: [3 Ways to simplify frontends with multiple microservices](https://kylenazario.com/blog/reducing-frontend-complexity-with-microservices).
 
-For my personal projects, I spent a fair bit of time rewriting this website in [SvelteKit](https://kit.svelte.dev). Svelte was a joy to learn and even more to write. I loved [building a full-content RSS feed]({base}/blog/full-content-rss-feed-with-sveltekit-part-two) for my posts and [contributing to Svelte open source]({base}/blog/svelte-testing-library-pr-globals). I also figured out a neat trick to write [even shorter Markdown image syntax]({base}/blog/markdown-images-for-sveltekit-blogs) using Remark.
+For my personal projects, I spent a fair bit of time rewriting this website in [SvelteKit](https://kit.svelte.dev). Svelte was a joy to learn and even more to write. I loved [building a full-content RSS feed](/blog/full-content-rss-feed-with-sveltekit-part-two) for my posts and [contributing to Svelte open source](/blog/svelte-testing-library-pr-globals). I also figured out a neat trick to write [even shorter Markdown image syntax](/blog/markdown-images-for-sveltekit-blogs) using Remark.
 
 I love the site. It's reinvigorated my love of blogging, which I am trying to do every week. Nothing improves your writing more than doing it as much as possible. It's been wonderful to reconnect to an old passion of mine.
 

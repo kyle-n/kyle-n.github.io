@@ -8,13 +8,9 @@ caption: Graphic design is my passion.
 keywords: opinion, news, cryptocurrency
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
 Although I dislike cryptocurrency, I am fascinated by [Tether](https://tether.to). I can't believe a company so insanely shady is a foundational part of the web3 ecosystem. Tether is, as Bloomberg crypto reporter [Zeke Faux][fauxfile] memorably [put it][wheretether], "practically quilted out of red flags".
 
-Here are some of those red flags, as best I understand them. Please [@ me]({base}/contact) if I got something wrong [^1], since I am not a crypto expert.
+Here are some of those red flags, as best I understand them. Please [@ me](/contact) if I got something wrong [^1], since I am not a crypto expert.
 
 [^1]: Do not @ me to defend web3. I don't care.
 

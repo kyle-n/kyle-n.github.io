@@ -5,8 +5,8 @@ import {
   BLOG_TITLE,
   BLOG_URL,
   DEFAULT_POSTS_PER_PAGE
-} from '$lib/blog-metadata';
-import { getAllPosts, getCorrectedPostDate } from '$lib/post-handlers';
+} from '#lib/blog-metadata.js';
+import { getAllPosts, getCorrectedPostDate } from '#lib/post-handlers.js';
 import { create } from 'xmlbuilder2';
 import { JSDOM } from 'jsdom';
 import { readFile } from 'fs/promises';
@@ -15,8 +15,6 @@ import rehypeStringify from 'rehype-stringify';
 import remarkParse from 'remark-parse';
 import remarkRehype from 'remark-rehype';
 import remarkGfm from 'remark-gfm';
-import remarkBehead from 'remark-behead';
-import { base } from '$app/paths';
 import { render } from 'svelte/server';
 import type { Component } from 'svelte';
 
@@ -88,10 +86,12 @@ async function getHtmlForPost(
 
   const processedMarkdown = await unified()
     .use(remarkParse)
+    // GFM is a parser extension (tables, strikethrough, task lists,
+    // footnotes); it must be registered with the parser, not after
+    // remark-rehype has already converted the tree to hast
+    .use(remarkGfm)
     .use(remarkRehype, { allowDangerousHtml: true })
     .use(rehypeStringify)
-    .use(remarkGfm)
-    .use(remarkBehead, { minDepth: 3 })
     .process(postMarkdown);
   let postHtml = processedMarkdown.toString();
 
@@ -138,7 +138,7 @@ async function getHtmlForPost(
   const postDom = new JSDOM();
   postDom.window.document.body.innerHTML = postHtml;
 
-  addBasePrefixToImages(postDom);
+  addImgPrefixToImages(postDom);
   removeBasePrefixFromElements(postDom);
   inlineFootnotes(postDom);
   await convertYouTubeEmbedsToLinks(postDom);
@@ -147,7 +147,7 @@ async function getHtmlForPost(
 
   if (leadImageFilename) {
     const leadImage = postDom.window.document.createElement('img');
-    leadImage.src = `${base}/img/${leadImageFilename}`;
+    leadImage.src = `/img/${leadImageFilename}`;
     if (leadImageCaption) {
       const caption = postDom.window.document.createElement('caption');
       caption.textContent = leadImageCaption;
@@ -158,14 +158,14 @@ async function getHtmlForPost(
   return postDom.window.document.body.innerHTML;
 }
 
-function addBasePrefixToImages(dom: JSDOM): void {
+function addImgPrefixToImages(dom: JSDOM): void {
   const allImages = Array.from(
     dom.window.document.getElementsByTagName('img')
   ) as HTMLImageElement[];
   allImages.forEach(image => {
     const src = image.getAttribute('src');
     if (src) {
-      image.setAttribute('src', `${base}/img/${src}`);
+      image.setAttribute('src', `/img/${src}`);
     }
   });
 }

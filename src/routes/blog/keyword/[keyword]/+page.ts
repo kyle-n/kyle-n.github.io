@@ -1,5 +1,5 @@
-import { getAllPosts } from '$lib/post-handlers.js';
-import type { ResolvedKeywordPosts } from '$lib/types.js';
+import { getAllPosts } from '#lib/post-handlers.js';
+import type { ResolvedKeywordPosts } from '#lib/types.js';
 
 export async function load({ params }): Promise<ResolvedKeywordPosts> {
   const keyword = params.keyword as string;

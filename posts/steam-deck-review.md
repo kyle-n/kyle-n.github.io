@@ -8,10 +8,6 @@ image: sd-stylized.webp
 caption: Based on a photo by Liam Dawe (Wikimedia Commons)
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
 I recently bought a [Steam Deck](https://store.steampowered.com/steamdeckd). Living across the country from my friends and family means I spend _many_ hours sitting in an airport. That seemed like it would be less bad if I could bring my whole Steam library with me.
 
 I purchased the OLED model with 512 GB of onboard storage. It has been a phenomenal gaming machine, perfect in every way but one.
@@ -28,7 +24,7 @@ Judged by its library, the Steam Deck excels. It plays [70%](https://boilingstea
 
 As a longtime PC gamer, this is delightful. PC gaming offers many fantastic games unavailable on other portables.
 
-For example, as a [huge From Software fan]({base}/blog/from-software-games-are-comedies), I loved playing the majority of _Dark Souls II_ on the Deck. It felt amazing to have a large, compelling virtual world on a handheld finetuned with From's best-in-class gameplay. The game was head-and-shoulders better than other games on Switch or mobile, and it's the worst _Dark Souls_.
+For example, as a [huge From Software fan](/blog/from-software-games-are-comedies), I loved playing the majority of _Dark Souls II_ on the Deck. It felt amazing to have a large, compelling virtual world on a handheld finetuned with From's best-in-class gameplay. The game was head-and-shoulders better than other games on Switch or mobile, and it's the worst _Dark Souls_.
 
 Best of all, I did not have to buy any new games to have something to play on Deck. The Steam Deck worked with the majority of my existing Steam library on day one. It's a huge value-add for longtime PC players.
 
@@ -38,7 +34,7 @@ For those with a large library in other launchers like the [Epic Games Store](ht
 
 The Steam Deck offers wide compatibility because it uses Proton, a compatibility layer for running Windows games on Linux. After a large download on day one of owning my Deck, Proton had most games running out of the box flawlessly.
 
-_Dark Souls II_ ran at a buttery-smooth 60 frames per second. It worked perfectly out of the box, except for having to [sync my own save]({base}/blog/steam-deck-save-syncing).
+_Dark Souls II_ ran at a buttery-smooth 60 frames per second. It worked perfectly out of the box, except for having to [sync my own save](/blog/steam-deck-save-syncing).
 
 The only things Proton can't handle are games that rely on Windows-only anti-cheat tools, like [_Destiny 2_](https://help.bungie.net/hc/en-us/articles/360049024592-Destiny-2-Steam-Guide#steam-deck-and-destiny-2-0-3) and [some *Call of Duty*s](https://old.reddit.com/r/SteamDeck/comments/135v78g/do_any_of_the_call_of_duty_games_function_on_the/).
 
@@ -52,7 +48,7 @@ Many of these tools are unfortunately Windows-only. You can try to get them goin
 
 SteamOS is good. Valve has built enough features into Steam that it works as a full OS. I especially like the custom controller setups.
 
-For things SteamOS can't do, the Deck lets you drop down into the KDE desktop environment. At that point, the Deck just becomes a Linux computer. This was useful when I [installed Maestral]({base}/blog/steam-deck-save-syncing) to sync my saves between my Deck and PC.
+For things SteamOS can't do, the Deck lets you drop down into the KDE desktop environment. At that point, the Deck just becomes a Linux computer. This was useful when I [installed Maestral](/blog/steam-deck-save-syncing) to sync my saves between my Deck and PC.
 
 There are a few rough edges, though. I couldn't get my Bluetooth headphones to connect to the Deck when in SteamOS mode.
 

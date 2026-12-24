@@ -9,7 +9,7 @@ caption: From "I Saw the TV Glow"
 ---
 
 <script>
-  import YoutubeEmbed from '$lib/components/youtube-embed.svelte'
+  import YoutubeEmbed from '#lib/components/youtube-embed.svelte'
 </script>
 
 It's been a weird year for film. The writer and actor strikes left us without a ton of obvious awards contenders. Still, we managed to get plenty of interesting and exciting films. Here were some of my favorites (and you can find the full list on [my Letterboxd](https://letterboxd.com/kyle_nazario/list/2024/)).

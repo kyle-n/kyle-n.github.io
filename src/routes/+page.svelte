@@ -1,11 +1,10 @@
 <script>
-  import { base } from '$app/paths';
-  import { BLOG_DESCRIPTION } from '$lib/blog-metadata';
-  import BuildTimePublishDate from '$lib/components/build-time-publish-date.svelte';
-  import CanonicalUrl from '$lib/components/canonical-url.svelte';
-  import DefaultLeadImage from '$lib/components/default-lead-image.svelte';
-  import PageDescription from '$lib/components/page-description.svelte';
-  import PageTitle from '$lib/components/page-title.svelte';
+  import { BLOG_DESCRIPTION } from '#lib/blog-metadata.js';
+  import BuildTimePublishDate from '#lib/components/build-time-publish-date.svelte';
+  import CanonicalUrl from '#lib/components/canonical-url.svelte';
+  import DefaultLeadImage from '#lib/components/default-lead-image.svelte';
+  import PageDescription from '#lib/components/page-description.svelte';
+  import PageTitle from '#lib/components/page-title.svelte';
 </script>
 
 <PageTitle title="Home" />
@@ -17,7 +16,7 @@
 <main>
   <section id="welcome-section">
     <div id="welcome-header">
-      <img src={base + '/img/me.webp'} alt="Kyle Nazario" />
+      <img src="/img/me.webp" alt="Kyle Nazario" />
       <div>
         <h1>Kyle Nazario</h1>
         <h2>Software Engineer</h2>

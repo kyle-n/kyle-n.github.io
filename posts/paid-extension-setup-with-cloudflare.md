@@ -253,8 +253,4 @@ This approach also only works for Safari if your extension is Mac-only and distr
 
 ### Please write in
 
-This is my first time setting up something like this. If you've spotted any obvious mistakes or have an idea for how to improve this setup, please [get in touch]({base}/contact).
-
-<script>
-  import {base} from '$app/paths';
-</script>
+This is my first time setting up something like this. If you've spotted any obvious mistakes or have an idea for how to improve this setup, please [get in touch](/contact).

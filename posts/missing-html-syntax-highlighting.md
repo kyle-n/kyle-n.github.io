@@ -6,10 +6,6 @@ date: 2024-07-01
 keywords: javascript, frontend, coding-stories
 ---
 
-<script>
-  import {base} from '$app/paths';
-</script>
-
 You would not believe the bug I solved last week.
 
 I've been working on [my employer's website](https://www.bitovi.com) while I'm between clients. Me and a couple other devs have been building new tools for marketing, fixing random CSS bugs, that kind of thing.

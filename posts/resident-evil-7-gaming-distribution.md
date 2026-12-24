@@ -9,7 +9,7 @@ caption: This is the least spooky picture from the game I could find. You're wel
 ---
 
 <script>
-  import YoutubeEmbed from '$lib/components/youtube-embed.svelte'
+  import YoutubeEmbed from '#lib/components/youtube-embed.svelte'
 </script>
 
 Let's take a break from programming to talk about one of my favorite franchises in gaming, Resident Evil. It's had a renaissance, one that demonstrates something important about modern video games and the internet itself. Even if you don't like _Resident Evil_ or video games at all, the story behind _RE7_ is worth reading, because of what it says about how the internet has changed commerce itself.

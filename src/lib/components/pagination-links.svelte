@@ -1,6 +1,4 @@
 <script lang="ts">
-  import { base } from '$app/paths';
-
   let {
     currentPage,
     totalPageCount
@@ -20,7 +18,7 @@
       {#if pageNumber === currentPage}
         <span>{pageNumber}</span>
       {:else}
-        <a href={`${base}/blog/page/${pageNumber}`} class="jumpy-link">
+        <a href={`/blog/page/${pageNumber}`} class="jumpy-link">
           {pageNumber}
         </a>
       {/if}

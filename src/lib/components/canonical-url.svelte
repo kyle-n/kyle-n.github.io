@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { BLOG_URL } from '$lib/blog-metadata';
+  import { BLOG_URL } from '#lib/blog-metadata.js';
 
   let { path }: { path: string } = $props();
 

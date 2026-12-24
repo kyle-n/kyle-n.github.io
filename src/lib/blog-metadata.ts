@@ -1,4 +1,4 @@
-import { dev } from '$app/environment';
+import { dev } from '$app/env';
 
 export const BLOG_TITLE = 'Kyle Nazario';
 export let BLOG_URL: string;

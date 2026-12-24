@@ -10,7 +10,7 @@ description: Sometimes, the reason something inefficient is good is because it's
 
 Engineers believe in efficiency. We believe doing something in 5 seconds is better than doing it in 5 minutes. We spend our lives automating, scripting, abstracting, doing everything possible to save time.
 
-And for the most part, this is good! I love how, as an software engineer, my job has been made more efficient. I love that I write web apps in a [framework]({base}/blog/full-content-rss-feed-with-sveltekit) that that compiles to an [interpreted language](https://developer.mozilla.org/en-US/docs/Web/JavaScript) that runs in an [engine](https://en.wikipedia.org/wiki/JavaScript_engine) written in a [compiled language](https://en.wikipedia.org/wiki/C%2B%2B) and so on all the way down to the physical switches that make up my circuit board. Those abstractions let me work _efficiently_.
+And for the most part, this is good! I love how, as an software engineer, my job has been made more efficient. I love that I write web apps in a [framework](/blog/full-content-rss-feed-with-sveltekit) that that compiles to an [interpreted language](https://developer.mozilla.org/en-US/docs/Web/JavaScript) that runs in an [engine](https://en.wikipedia.org/wiki/JavaScript_engine) written in a [compiled language](https://en.wikipedia.org/wiki/C%2B%2B) and so on all the way down to the physical switches that make up my circuit board. Those abstractions let me work _efficiently_.
 
 But lately, I’ve been thinking about when efficiency makes life worse. It started when I turned on the radio.
 
@@ -54,7 +54,3 @@ But I’d be lying if I said it doesn’t hurt the station. When I tune in, a lo
 With engineering, more efficient is always better (assuming you're not also making some other part of the system worse). But art isn't like that. Art is about experience and human connections and special moments that happen just once at 11am on a Tuesday on college radio.
 
 Sometimes, the reason something inefficient is good is _because_ it's inefficient.
-
-<script>
-  import {base} from '$app/paths';
-</script>

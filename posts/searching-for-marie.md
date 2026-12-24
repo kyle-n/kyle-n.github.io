@@ -7,8 +7,7 @@ keywords: film
 ---
 
 <script>
-  import {base} from '$app/paths';
-  import YoutubeEmbed from '$lib/components/youtube-embed.svelte'
+  import YoutubeEmbed from '#lib/components/youtube-embed.svelte'
 </script>
 
 I [recently watched](https://letterboxd.com/kyle_nazario/films/diary/for/2023/12/02/) Sophia Coppola's _Marie Antoinette_. I had never seen one of her movies and wanted to prepare for _Priscilla_.
@@ -51,7 +50,7 @@ Quora confounded me [^1] and did not answer the question.
 
 Next, I tried digging through some blog spam.
 
-"All That's Interesting" [claims](https://allthatsinteresting.com/marie-antoinette-death) it's a legend, but judging by their name and [copious weight-loss ads]({base}/img/marie-search-6.webp), they seem not credible.
+"All That's Interesting" [claims](https://allthatsinteresting.com/marie-antoinette-death) it's a legend, but judging by their name and [copious weight-loss ads](/img/marie-search-6.webp), they seem not credible.
 
 I refined my Google search to "did marie antoinette bow before the mob." The top snippet was from an [article in the Independent](https://www.independent.co.uk/arts-entertainment/films/features/queen-fatale-there-s-something-about-marie-6230917.html), from when _Marie Antoinette_ released in 2006. That article claims she _did_ face the crowd, but it cites no sources. I also can't tell if it's talking about the events of the film or reality.
 
@@ -59,7 +58,7 @@ The next Google result is from [nobility.org](https://nobility.org/2012/03/marie
 
 The website claims Marie Antoinette appeared before the crowd, but cites no sources.
 
-[HistoryAnswers.co.uk](https://www.historyanswers.co.uk/kings-queens/marie-antoinette-the-hated-queen/), the next Google result, claims she faced the crowd. Maybe she faced the crowd but did not literally bow? It's also hard to trust HistoryAnswers.co.uk given the name and [vaguely NSFW chumbox advertising]({base}/img/marie-search-7.webp).
+[HistoryAnswers.co.uk](https://www.historyanswers.co.uk/kings-queens/marie-antoinette-the-hated-queen/), the next Google result, claims she faced the crowd. Maybe she faced the crowd but did not literally bow? It's also hard to trust HistoryAnswers.co.uk given the name and [vaguely NSFW chumbox advertising](/img/marie-search-7.webp).
 
 ### Smithsonian
 
